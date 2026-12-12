@@ -1,0 +1,38 @@
+[
+  {
+    "config": "agentic_verify",
+    "n": 1000,
+    "answer_em": 0.324,
+    "answer_f1": 0.4338,
+    "sp_em": 0.0,
+    "sp_precision": 0.121,
+    "sp_recall": 0.9101,
+    "sp_f1": 0.2104,
+    "evidence_contains_gold_title": 0.994,
+    "citation_precision": 0.8845,
+    "citations_total": 814,
+    "unsupported_claim_rate": 0.5352,
+    "f1_by_type": {
+      "bridge": 0.4632,
+      "comparison": 0.3138
+    }
+  },
+  {
+    "config": "agentic_verify",
+    "n": 1000,
+    "answer_em": 0.286,
+    "answer_f1": 0.3957,
+    "sp_em": 0.0,
+    "sp_precision": 0.1187,
+    "sp_recall": 0.8939,
+    "sp_f1": 0.2066,
+    "evidence_contains_gold_title": 0.993,
+    "citation_precision": 0.8093,
+    "citations_total": 1033,
+    "unsupported_claim_rate": 0.186,
+    "f1_by_type": {
+      "bridge": 0.4188,
+      "comparison": 0.3016
+    }
+  }
+]

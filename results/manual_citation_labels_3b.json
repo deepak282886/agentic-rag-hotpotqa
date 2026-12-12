@@ -1,0 +1,10 @@
+{
+  "n": 100,
+  "claim_supported": 37,
+  "claim_supported_rate": 0.37,
+  "citation_correct": 78,
+  "citation_correct_rate": 0.78,
+  "index_echo_answers": 109,
+  "index_echo_rate": 0.109,
+  "sampled_echo": 12
+}

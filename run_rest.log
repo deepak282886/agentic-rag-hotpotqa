@@ -1,0 +1,26 @@
+=== hybrid (1000 questions) ===
+  "n": 1000,
+  "minutes": 2.4,
+  "per_question_s": 0.14,
+  "out": "<repo>/results/preds_hybrid.jsonl"
+}
+=== hybrid_rerank (1000 questions) ===
+  "n": 1000,
+  "minutes": 33.7,
+  "per_question_s": 2.02,
+  "out": "<repo>/results/preds_hybrid_rerank.jsonl"
+}
+=== agentic (1000 questions) ===
+  "n": 1000,
+  "minutes": 38.4,
+  "per_question_s": 2.3,
+  "out": "<repo>/results/preds_agentic.jsonl"
+}
+=== agentic_verify (1000 questions) ===
+  "n": 1000,
+  "minutes": 70.6,
+  "per_question_s": 4.23,
+  "out": "<repo>/results/preds_agentic_verify.jsonl"
+}
+REMAINING_CONFIGS_DONE
+EXIT=0

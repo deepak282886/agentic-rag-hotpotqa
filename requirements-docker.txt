@@ -1,0 +1,8 @@
+# CPU-only stack for the demo container (no torch: retrieval is FAISS + BM25, generation is remote vLLM)
+gradio==6.33.0
+sentence-transformers==5.1.1
+faiss-cpu==1.12.0
+rank-bm25==0.2.2
+langgraph==0.6.11
+openai==1.109.1
+datasets==4.8.0

@@ -1,0 +1,19 @@
+=== closed_book (1000 questions) ===
+  "n": 1000,
+  "minutes": 0.7,
+  "per_question_s": 0.04,
+  "out": "<repo>/results/preds_closed_book.jsonl"
+}
+=== naive (1000 questions) ===
+  "n": 1000,
+  "minutes": 2.7,
+  "per_question_s": 0.16,
+  "out": "<repo>/results/preds_naive.jsonl"
+}
+=== hybrid (1000 questions) ===
+  "n": 1000,
+  "minutes": 4.5,
+  "per_question_s": 0.27,
+  "out": "<repo>/results/preds_hybrid.jsonl"
+}
+=== hybrid_rerank (1000 questions) ===

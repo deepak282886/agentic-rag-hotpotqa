@@ -1,0 +1,10 @@
+{
+  "manual_n": 100,
+  "manual_claim_supported": 25,
+  "manual_claim_supported_rate": 0.25,
+  "manual_citation_correct": 54,
+  "manual_citation_correct_rate": 0.54,
+  "manual_sample_cites_anything": 60,
+  "population_answers_with_a_citation": 660,
+  "population_answers_with_a_citation_rate": 0.66
+}
